@@ -15,7 +15,7 @@
 
 ### 🛠 Tech
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,tailwind,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,tailwind,python,ts,git&theme=dark" />
 </p>
 
 ---
